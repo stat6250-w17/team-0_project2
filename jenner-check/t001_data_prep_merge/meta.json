@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep_merge",
+  "source_file": "STAT6250-01_w17-team-0_project2_data_preparation.sas",
+  "source_blob_sha": "c78c9f95467e2c979f5ee9046f246508a7809479",
+  "source_commit": "93ab87206fe6dc5d1f1e1bd6ca6919307f8fffcb",
+  "notes": "Full data-prep pipeline: PROC FORMAT (2 custom formats), 4x PROC SORT NODUPKEY, and the 4-way PROC SQL inner join that builds cde_2014_analytic_file, kept verbatim. The PROC HTTP + PROC IMPORT block that downloads the 4 real CDE workbooks was replaced with small inline DATALINES matching each workbook's real column schema (verified against the actual .xls headers in the repo's data/ dir) and realistic value ranges; all school names/codes are invented. Two qualifications were added in HAVING/ORDER BY (A.Percent_Eligible_FRPM_K12 qualified; CDS_Code referenced via CALCULATED) per SAS 9.4's own PROC SQL rules -- confirmed via sas-expert dispatch that the original bare references are invalid SAS 9.4 (requires CALCULATED for a non-aggregate computed alias in HAVING; Percent_Eligible_FRPM_K12 is genuinely ambiguous once both frpm1415_raw_sorted and frpm1516_raw_sorted are joined), so this is a correctness fix, not a Jenner bug. No regression test filed."
+}

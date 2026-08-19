@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T02:19:38Z",
+  "_captured_run_id": "r_6a608d72e7834155b92e16e92e024ee9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cde_2014_analytic_file_frpm_sort (10 rows, 2 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 1 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

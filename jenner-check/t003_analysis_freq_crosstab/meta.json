@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_analysis_freq_crosstab",
+  "source_file": "STAT6250-01_w17-team-0_project2_data_analysis_by_IL.sas",
+  "source_blob_sha": "3e18a0d4f01bf9c5d0ac480eaf993501234e4a44",
+  "source_commit": "93ab87206fe6dc5d1f1e1bd6ca6919307f8fffcb",
+  "notes": "Second research question block (FRPM eligibility vs. SAT>=1500 crosstab). The two PROC FORMAT value statements are copied verbatim from the data-prep script; cde_2014_analytic_file is inlined as 12 mock rows (Percent_Eligible_FRPM_K12, PCTGE1500) in the real value ranges. The PROC FREQ table request, WHERE, FORMAT, and LABEL statements are unmodified from the original."
+}

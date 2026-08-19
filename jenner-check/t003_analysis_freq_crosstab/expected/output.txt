@@ -1,0 +1,29 @@
+Research Question: Can free/reduced-price meals (FRPM) eligibility rate be used to predict the proportion of high school graduates earning a combined score of at least 1500 on the SAT?
+Rationale: This would help inform whether child-poverty levels are associated with college-preparedness rates, providing a strong indicator for the types of schools most in need of college-preparation outreach.
+
+                                                   The FREQ Procedure
+
+Table of Percent Eligible for free/reduced-price meals by Percent with combined SAT scores exceeding 1500
+
+Frequency
+Row Pct
+
+Percent Eligible for free/reduced-price meals |Q1 SAT_Scores_GE_1500 |Q2 SAT_Scores_GE_1500 |Q3 SAT_Scores_GE_1500 |Q4 SAT_Scores_GE_1500 |                 Total
+----------------------------------------------+----------------------+----------------------+----------------------+----------------------+----------------------
+Q1 FRPM                                       |                    4 |                    0 |                    0 |                    0 |                     4
+                                              |               100.00 |                 0.00 |                 0.00 |                 0.00 |                100.00
+----------------------------------------------+----------------------+----------------------+----------------------+----------------------+----------------------
+Q2 FRPM                                       |                    2 |                    1 |                    2 |                    1 |                     6
+                                              |                33.33 |                16.67 |                33.33 |                16.67 |                100.00
+----------------------------------------------+----------------------+----------------------+----------------------+----------------------+----------------------
+Q3 FRPM                                       |                    0 |                    0 |                    0 |                    1 |                     1
+                                              |                 0.00 |                 0.00 |                 0.00 |               100.00 |                100.00
+----------------------------------------------+----------------------+----------------------+----------------------+----------------------+----------------------
+Q4 FRPM                                       |                    0 |                    0 |                    0 |                    1 |                     1
+                                              |                 0.00 |                 0.00 |                 0.00 |               100.00 |                100.00
+----------------------------------------------+----------------------+----------------------+----------------------+----------------------+----------------------
+Total                                         |                    6 |                    1 |                    2 |                    3 |                    12
+
+
+As can be seen, there was an extremely high correlation between student poverty and SAT scores in AY2014-15, with lower-poverty schools much more likely to have high proportions of students with combined SAT scores exceeding 1500.
+Possible explanations for this correlation include child-poverty rates tending to be higher at schools with lower overall academic performance and quality of instruction. In addition, students in non-poverish conditions are more likely to have parents able to pay for SAT preparation.

@@ -1,0 +1,86 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT Percent_Eligible_FRPM_K12_bins defined (4 ranges).
+NOTE: FORMAT PCTGE1500_bins defined (4 ranges).
+NOTE: DATA frpm1415_raw
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote frpm1415_raw (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA frpm1516_raw
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote frpm1516_raw (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA gradaf15_raw
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote gradaf15_raw (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sat15_raw
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote sat15_raw (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=frpm1415_raw
+
+NOTE: Read 10 rows from frpm1415_raw.
+NOTE: Wrote frpm1415_raw_sorted (10 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=frpm1516_raw
+
+NOTE: Read 10 rows from frpm1516_raw.
+NOTE: Wrote frpm1516_raw_sorted (10 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=gradaf15_raw
+
+NOTE: Read 10 rows from gradaf15_raw.
+NOTE: Wrote gradaf15_raw_sorted (10 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=sat15_raw
+
+NOTE: Read 10 rows from sat15_raw.
+NOTE: Wrote sat15_raw_sorted (10 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Table cde_2014_analytic_file created.
+NOTE: PROC SQL statement used.
+NOTE: DATA cde_2014_analytic_file_dups
+
+
+NOTE: Read 10 rows from cde_2014_analytic_file.
+NOTE: Wrote cde_2014_analytic_file_dups (0 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=cde_2014_analytic_file
+
+NOTE: Read 10 rows from cde_2014_analytic_file.
+NOTE: Wrote cde_2014_analytic_file_frpm_sort (10 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=cde_2014_analytic_file
+
+NOTE: Read 10 rows from cde_2014_analytic_file.
+NOTE: Wrote cde_2014_analytic_sat_sort (10 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=cde_2014_analytic_file
+
+NOTE: PROC PRINT completed: 10 observations printed, 6 variables

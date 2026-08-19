@@ -1,0 +1,18 @@
+Research Question: What are the top five schools experiencing the biggest increase in percent eligible for free/reduced-price meals between AY2014-15 and AY2015-16?
+  Rationale: This should help identify schoos to consider for new outreach based upon increasing child-poverty levels.
+
+
+       School_Name  frpm_rate_change_2014_to_2015
+------------------  -----------------------------
+Foothill_Prep                                0.55
+Oakmont_High                                 0.41
+Cedar_Ridge_High                             0.31
+Greenfield_Academy                           0.28
+Lakeside_Charter                             0.22
+
+... 5 more observations (showing 5 of 10)
+
+
+Of the five schools with the greatest increases in percent eligible for free/reduced-price meals between AY2014-15 and AY2015-16, the increase in percent eligible ranges from about 41% to about 55%.
+Given the magnitude of these changes, further investigation should be performed to ensure no data errors are involved.
+However, assuming there are no data issues underlying this analysis, possible explanations for such large increases include changing CA demographics and recent loosening of the rules under which students qualify for free/reduced-price meals.

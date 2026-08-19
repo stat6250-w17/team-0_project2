@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_frpm_top5",
+  "source_file": "STAT6250-01_w17-team-0_project2_data_analysis_by_IL.sas",
+  "source_blob_sha": "3e18a0d4f01bf9c5d0ac480eaf993501234e4a44",
+  "source_commit": "93ab87206fe6dc5d1f1e1bd6ca6919307f8fffcb",
+  "notes": "First research question block (top-5 schools by FRPM eligibility increase 2014-15 to 2015-16): titles/footnotes/PROC PRINT(obs=5) with ID/VAR kept verbatim; the %include'd analytic dataset cde_2014_analytic_file_frpm_sort is inlined here as 10 mock rows (School_Name, frpm_rate_change_2014_to_2015) sorted descending, matching the shape the data-prep script's PROC SQL join + PROC SORT produce."
+}
